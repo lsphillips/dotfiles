@@ -1,3 +1,5 @@
+// %LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+
 {
 	"$schema" : "https://aka.ms/terminal-profiles-schema",
 
@@ -15,7 +17,7 @@
 	{
 		"defaults" :
 		{
-			"fontFace" : "MesloLGM Nerd Font"
+			"font" : { "face" : "MesloLGM Nerd Font" }
 		},
 
 		"list" :
@@ -31,17 +33,11 @@
 				"name" : "Windows PowerShell",
 				"commandline" : "powershell.exe -nologo",
 				"startingDirectory" : "%USERPROFILE%"
-			},
-			{
-				"guid" : "{51855cb2-8cce-5362-8f54-464b92b32386}",
-				"hidden" : false,
-				"name" : "Ubuntu",
-				"source" : "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
 			}
 		]
 	},
 
-	"startupActions" : "new-tab -p \"PowerShell\"; split-pane -H -s .2 -p \"PowerShell\"",
+	"startupActions" : "new-tab -p \"PowerShell\"; split-pane -H -s .3 -p \"PowerShell\"",
 
 	"schemes" : [],
 
@@ -53,34 +49,43 @@
 				"action" : "copy",
 				"singleLine" : false
 			},
-			"keys" : "ctrl+c"
+			"id" : "User.Copy"
 		},
 		{
 			"command" : "paste",
-			"keys" : "ctrl+v"
+			"id" : "User.Paste"
 		},
 		{
 			"command" : "find",
-			"keys" : "ctrl+shift+f"
+			"id" : "User.Find"
 		},
 		{
 			"command" :
 			{
 				"action" : "splitPane",
-				"split" : "horizontal",
+				"split" : "down",
 				"splitMode" : "duplicate"
 			},
-			"keys" : "ctrl+shift+o"
+			"id" : "User.SplitDown"
 		},
 		{
 			"command" :
 			{
 				"action" : "splitPane",
-				"split" : "vertical",
+				"split" : "right",
 				"splitMode" : "duplicate"
 			},
-			"keys" : "ctrl+shift+e"
+			"id" : "User.SplitRight"
 		}
+	],
+
+	"keybindings" :
+	[
+		{ "keys" : "ctrl+c", "id" : "User.Copy" },
+		{ "keys" : "ctrl+v", "id" : "User.Paste" },
+		{ "keys" : "ctrl+shift+f", "id" : "User.Find" },
+		{ "keys" : "ctrl+shift+o", "id" : "User.SplitDown" },
+		{ "keys" : "ctrl+shift+e", "id" : "User.SplitRight" }
 	],
 
 	"disabledProfileSources" :

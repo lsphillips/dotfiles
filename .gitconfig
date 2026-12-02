@@ -1,5 +1,8 @@
+# ~/.gitconfig
+
 [user]
 	name = lsphillips
+	email = lsphillips@users.noreply.github.com
 
 [core]
 	editor = code --wait
@@ -21,5 +24,25 @@
 [mergetool "code"]
 	cmd = code --wait $MERGED
 
-[url "ssh://git@github.com:lsphillips"]
-	insteadOf = https://github.com/lsphillips
+[url "ssh://git@github.com/lsphillips/"]
+	insteadOf = https://github.com/lsphillips/
+
+[commit]
+	gpgsign = true
+
+[tag]
+	gpgSign = true
+
+# Create a local file that looks like this so gpg signing
+# works.
+#
+# ```
+# [user]
+#     signingkey = xxxxxxxxxx
+#
+# # Only for windows.
+# [gpg]
+#     program = C:/Path/To/Gpg/Executable.exe
+# ```
+[include]
+    path = ~/.gitconfig.local

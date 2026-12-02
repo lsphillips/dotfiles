@@ -1,0 +1,6 @@
+# ~/.config/gh/config.yml (macOS & Linux)
+# %APPDATA%\GitHub CLI\config.yml (Windows)
+
+git_protocol: https
+editor: 'code --wait'
+prompt: enabled
